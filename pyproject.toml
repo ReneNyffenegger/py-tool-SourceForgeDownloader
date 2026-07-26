@@ -4,7 +4,7 @@ build-backend   = "setuptools.build_meta"
 
 [project]
 name            = "SourceForgeDownloader"
-version         = "0.1.0"
+version         = "0.1.1"
 description     = "Download files of a SourceForge repository"
 readme          = "README.md"
 license         = { file = "LICENSE.md" }
@@ -21,4 +21,4 @@ classifiers     = [
 
 [project.urls]
 Repository = "https://github.com/ReneNyffenegger/py-tool-SourceForgeDownloader"
-Homepage   = "https://renenyffenegger.ch/version-control-systems/SourceForge/downloader"
+Homepage   = "https://renenyffenegger.ch/notes/development/version-control-systems/SourceForge/downloader"
