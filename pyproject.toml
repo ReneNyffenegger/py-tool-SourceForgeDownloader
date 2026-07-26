@@ -1,0 +1,24 @@
+[build-system]
+requires        =["setuptools>=61.0"]
+build-backend   = "setuptools.build_meta"
+
+[project]
+name            = "SourceForgeDownloader"
+version         = "0.1.0"
+description     = "Download files of a SourceForge repository"
+readme          = "README.md"
+license         = { file = "LICENSE.md" }
+requires-python = ">=3.8"
+authors         = [ {name = "René Nyffenegger"} ]
+dependencies    = [
+    "requests",
+    "beautifulsoup4",
+]
+classifiers     = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/ReneNyffenegger/py-tool-SourceForgeDownloader"
+Homepage   = "https://renenyffenegger.ch/version-control-systems/SourceForge/downloader"
